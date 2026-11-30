@@ -109,7 +109,7 @@ If there's a mistake in `library.js` (a missing comma or quote, a Dad tile witho
 
 ## Credits
 
-Tim Broussard, Brenton, Legion, and Faleofaz ([contact](https://faleofaz.org/#contact)). In the app: hold ⚙ → **About & credits**.
+Tim, Brenton, Legion, and Faleofaz ([contact](https://faleofaz.org/#contact)). In the app: hold ⚙ → **About & credits**.
 
 - Pictures: [Fluent Emoji](https://github.com/microsoft/fluentui-emoji) © Microsoft, MIT licence (see `img/LICENSE-fluent-emoji.txt`).
 - Voices: recorded ahead of time with [Kokoro](https://github.com/hexgrad/kokoro) (Apache 2.0), an open-source speech model, so the phone plays recordings instead of needing a speech engine (it saves the chosen voice for offline use).

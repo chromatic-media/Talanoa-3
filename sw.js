@@ -4,7 +4,7 @@
    Everything the board needs is kept on the phone, so it keeps working with no
    internet. Voice clips go in their own cache ("tt3-voices") that survives app
    updates; the page fills it for whichever voice is selected. */
-var VERSION = '2f639a7b5ad1';
+var VERSION = 'd4d83c9a47ae';
 var CACHE = 'tt3-app-' + VERSION;
 var VOICE_CACHE = 'tt3-voices';
 var SHARE_CACHE = 'tt3-share';       /* a photo shared to Talanoa, until the page picks it up */
